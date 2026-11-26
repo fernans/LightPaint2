@@ -1,0 +1,11 @@
+bin/Release/
+obj/
+*.depend
+*.layout
+Copia de shiva/
+Copia de */
+Thumbs.db
+Desktop.ini
+.DS_Store
+*~
+*.swp

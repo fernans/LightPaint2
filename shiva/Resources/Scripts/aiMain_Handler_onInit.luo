@@ -1,0 +1,21 @@
+
+
+
+
+
+
+
+function aiMain.onInit()
+
+
+application.setCurrentUserScene("main")
+hud.setCursorVisible(application.getCurrentUser(),false)
+
+
+local fondo=application.getCurrentUserSceneTaggedObject("fondo")
+shape.overrideMeshMaterialEffectMap0(fondo,"pmFondo",shape.kMapTypePixelMap)
+
+
+
+
+end

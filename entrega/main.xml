@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<?xml-stylesheet type="text/xsl" href="main.xsl"?>
+
+<ExportReport name="main" Compress_Size="435473" UnCompress_Size="4199013" FileCount="18" >
+	<Resource Name="Textures" Compress_Size="433184" UnCompress_Size="4194940" FileCount="5" >
+		<File Name="camara" UnCompress_Size="699192" Compress_Size="109188" Extension="dds" />
+		<File Name="camara" UnCompress_Size="699188" Compress_Size="105057" Extension="pvr" />
+		<File Name="camara" UnCompress_Size="699116" Compress_Size="69961" Extension="etc" />
+		<File Name="DefaultFont" UnCompress_Size="699188" Compress_Size="78984" Extension="pvr" />
+		<File Name="DefaultFont" UnCompress_Size="1398256" Compress_Size="69994" Extension="dds" />
+	</Resource>
+	<Resource Name="Scripts" Compress_Size="997" UnCompress_Size="1475" FileCount="5" >
+		<File Name="aiMain_Handler_onSwapShowCam" UnCompress_Size="217" Compress_Size="146" Extension="lub" />
+		<File Name="aiMain_Handler_onExit" UnCompress_Size="203" Compress_Size="136" Extension="lub" />
+		<File Name="aiMain_Handler_onInit" UnCompress_Size="467" Compress_Size="320" Extension="lub" />
+		<File Name="aiMain_Handler_onKeyboardKeyDown" UnCompress_Size="383" Compress_Size="258" Extension="lub" />
+		<File Name="aiMain_Handler_onClear" UnCompress_Size="205" Compress_Size="137" Extension="lub" />
+	</Resource>
+	<Resource Name="AIModels" Compress_Size="89" UnCompress_Size="126" FileCount="1" >
+		<File Name="aiMain" UnCompress_Size="126" Compress_Size="89" Extension="aim" />
+	</Resource>
+	<Resource Name="Fonts" Compress_Size="224" UnCompress_Size="287" FileCount="1" >
+		<File Name="DefaultFont" UnCompress_Size="287" Compress_Size="224" Extension="fnt" />
+	</Resource>
+	<Resource Name="Scenes" Compress_Size="537" UnCompress_Size="1327" FileCount="1" >
+		<File Name="main" UnCompress_Size="1327" Compress_Size="537" Extension="scn" />
+	</Resource>
+	<Resource Name="HUD" Compress_Size="120" UnCompress_Size="183" FileCount="1" >
+		<File Name="adornos" UnCompress_Size="183" Compress_Size="120" Extension="hud" />
+	</Resource>
+	<Resource Name="Meshes" Compress_Size="112" UnCompress_Size="293" FileCount="1" >
+		<File Name="fondo" UnCompress_Size="293" Compress_Size="112" Extension="msh" />
+	</Resource>
+	<Resource Name="Materials" Compress_Size="87" UnCompress_Size="177" FileCount="1" >
+		<File Name="fondo" UnCompress_Size="177" Compress_Size="87" Extension="mat" />
+	</Resource>
+	<Resource Name="Games" Compress_Size="102" UnCompress_Size="189" FileCount="1" >
+		<File Name="main" UnCompress_Size="189" Compress_Size="102" Extension="gam" />
+	</Resource>
+	<Resource Name="PixelMaps" Compress_Size="21" UnCompress_Size="16" FileCount="1" >
+		<File Name="pmFondo" UnCompress_Size="16" Compress_Size="21" Extension="pmp" />
+	</Resource>
+</ExportReport>
